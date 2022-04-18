@@ -6,6 +6,7 @@ SpaceStation14
 * Disposal unit
 * APC
 * air vent
+* firelock
 
 ## Botanic
 
@@ -24,3 +25,16 @@ SpaceStation14
 * wide sink
 * microwave
 * Dinnerware
+
+## Bar
+
+* Booze-O-Mat
+* booze dispenser
+* soda dispenser
+* bar stool
+* piano
+* fork
+* Teacup
+* chair
+* table
+* cigarette machine
