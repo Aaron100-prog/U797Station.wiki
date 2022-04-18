@@ -9,6 +9,9 @@ SpaceStation14
 * firelock
 * bed
 * carpet
+* emergency closet
+* fire safety closet
+* airlock
 
 ## Botanic
 
@@ -27,6 +30,10 @@ SpaceStation14
 * wide sink
 * microwave
 * Dinnerware
+* chefDrobe
+* freezer
+* chef's closet
+* meat spike
 
 ## Bar
 
@@ -59,3 +66,20 @@ SpaceStation14
 * salvage magnet
 * salvage specialist's equipment
 * cell recharger
+* paper
+* extinguisher cabinet
+
+## Brücke
+
+* medical records computer
+* crew monitoring console
+* pilot seat
+* communications computer
+* id card computer
+* alerts computer
+* criminal records computer
+* uniform printer
+* ptech
+* head of personnel's locker
+* nuclear fission exlosive
+* captain's locker
