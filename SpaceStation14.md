@@ -7,6 +7,8 @@ SpaceStation14
 * APC
 * air vent
 * firelock
+* bed
+* carpet
 
 ## Botanic
 
@@ -38,3 +40,22 @@ SpaceStation14
 * chair
 * table
 * cigarette machine
+
+## Cargo
+
+* Crate
+* autolathe
+* cargo telepad
+* cargo ordering computer
+* conveyor belt
+* lever
+* cargo request computer
+* hand labeler
+* rack
+* cargodrobe
+* cargo wardrobe
+* quartermaster's locker
+* blast door
+* salvage magnet
+* salvage specialist's equipment
+* cell recharger
